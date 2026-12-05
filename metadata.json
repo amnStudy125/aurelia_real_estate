@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Real Estate",
+  "description": "A high-end residential real estate portal containing prestige listings, sorted inspection rosters, advanced local registries, and elegant editorial layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
